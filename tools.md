@@ -1,7 +1,7 @@
 <div class="wikidoc">
 <h1>Modul <strong>tools</strong></h1>
 <p>In diesem Modul sind die kleinen Routinen enthalten,&nbsp;die helfen, viele nicht kategorisierte Aufgaben im Alltag zu bew&auml;ltigen.</p>
-<table width="100%">
+<table>
 <tbody>
 <tr>
 <th>Routine</th>
@@ -11,7 +11,7 @@
 <th>Parameter</th>
 </tr>
 <tr>
-<td>usp_db_info</td>
+<td style="font-size: 8pt">usp_db_info</td>
 <td>
 <p>SP</p>
 </td>
