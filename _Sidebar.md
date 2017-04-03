@@ -10,3 +10,5 @@
     * Module
       * [base](base)
       * [tools](tools)
+    * Diverses
+      * [DB Name Patterns](DB Name Patterns)
