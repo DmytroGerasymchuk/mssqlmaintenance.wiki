@@ -3,7 +3,7 @@
 <p>In diesem Modul sind Routinen f&uuml;r eine standardisierte Erledigung diverser Wartungsaufgaben gesammelt.<br>
 <br>
 Im Falle der Verwendung der Datenbank-Namen-Patterns als Parameter einer Routine s.
-<a href="/wikipage?title=DB%20Name%20Patterns&referringTitle=maint">DB Name Patterns</a> f&uuml;r mehr Informationen.<br>
+<a href="./DB-Name-Patterns">DB Name Patterns</a> f&uuml;r mehr Informationen.<br>
 <br>
 </p>
 <table>
