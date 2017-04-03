@@ -14,7 +14,7 @@
 </tr>
 
 <tr>
-<td>udf_is_system_job</td>
+<td><Sub>udf_is_system_job</Sub></td>
 <td>UDF</td>
 <td>0.5</td>
 <td><Sub>Gibt BIT zur&uuml;ck, ob der Job ein System- oder User-Job ist, anhand der LIKE-Patterns in der Tabelle
@@ -24,7 +24,7 @@
 
 <tr>
 <td>
-<p>udf_standard_log_name</p>
+<p><Sub>udf_standard_log_name</Sub></p>
 </td>
 <td>UDF</td>
 <td>0.5</td>
@@ -36,7 +36,7 @@
 
 <tr>
 <td>
-<p>usp_check_log_names</p>
+<p><Sub>usp_check_log_names</Sub></p>
 </td>
 <td>SP</td>
 <td>0.5</td>
@@ -47,7 +47,7 @@
 
 <tr>
 <td>
-<p>usp_get_current_job_state&nbsp;</p>
+<p><Sub>usp_get_current_job_state</Sub></p>
 </td>
 <td>SP</td>
 <td>0.5</td>
@@ -60,7 +60,7 @@
 
 <tr>
 <td>
-<p>udf_get_step_id_by_name</p>
+<p><Sub>udf_get_step_id_by_name</Sub></p>
 </td>
 <td>UDF</td>
 <td>0.5</td>
@@ -75,7 +75,7 @@
 
 <tr>
 <td>
-<p>usp_analyze_run_history</p>
+<p><Sub>usp_analyze_run_history</Sub></p>
 </td>
 <td>SP</td>
 <td>0.5</td>
@@ -96,7 +96,7 @@ Steht nur ab SQL Server 2012 und h&ouml;her zur Verf&uuml;gung!</strong></Sub></
 
 <tr>
 <td>
-<p>usp_add_step</p>
+<p><Sub>usp_add_step</Sub></p>
 </td>
 <td>SP</td>
 <td>0.5</td>
