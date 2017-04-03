@@ -19,10 +19,11 @@ Konfigurations-Einträge in der Tabelle **base.tblConfigValue**:
 
 |Eintrag|Bedeutung|Default-Wert|Kommentar|
 |-|-|-|-|
-|maint.backup_path|Root-Verzeichnis für alle Verzeichnisse für Sicherungen der einzelnen Datenbanken|**$$$NOTSET$$$**|Setzen Sie auf den gewünschten Wert unmittelbar nach der Installation!|
-|maint.backup_retention_days|Vorhaltezeitraum, Tage, für Sicherungsmedien auf der Platte|**4**| |
-|maint.notify_operator|Operator, der über alle Probleme und Unregelmäßigkeiten während des Backups informiert werden soll.|**MaintDB-DBA**| |
-|maint.backup_temp_path|Temp-Verzeichnis zum Zwischenspeichern der Backups| |Dieser Wert ist standardmäßig nicht eingetragen. Sie können diesen Eintrag erstellen, um bspw. Sicherungen erst Mal lokal auszuführen und ggf. Medium zu prüfen, und erst dann auf als Freigabe im Netz vorhandenen **maint.backup_path** zu verschieben. Dadurch kann die Anzahl der Netzwerk-Operationen reduziert werden.|
+|<Sub>maint.backup_path</Sub>|<Sub>Root-Verzeichnis für alle Verzeichnisse für Sicherungen der einzelnen Datenbanken</Sub>|<Sub>**$$$NOTSET$$$**</Sub>|<Sub>Setzen Sie auf den gewünschten Wert unmittelbar nach der Installation!</Sub>|
+|<Sub>maint.backup_retention_days</Sub>|<Sub>Vorhaltezeitraum, Tage, für Sicherungsmedien auf der Platte</Sub>|<Sub>**4**</Sub>| |
+|<Sub>maint.notify_operator</Sub>|<Sub>Operator, der über alle Probleme und Unregelmäßigkeiten während des Backups informiert werden soll.</Sub>|<Sub>**MaintDB-DBA**</Sub>| |
+|<Sub>maint.backup_temp_path</Sub>|<Sub>Temp-Verzeichnis zum Zwischenspeichern der Backups</Sub>| |<Sub>Dieser Wert ist standardmäßig nicht eingetragen. Sie können diesen Eintrag erstellen, um bspw. Sicherungen erst Mal lokal auszuführen und ggf. Medium zu prüfen, und erst dann auf als Freigabe im Netz vorhandenen **maint.backup_path** zu verschieben. Dadurch kann die Anzahl der Netzwerk-Operationen reduziert werden.</Sub>|
+
 Konfigurations-Einträge in der Tabelle **base.tblIndividualBackupSetting**:
 
 Die globalen Server-weiten Einstellungen für Vorhaltezeitraum der Sicherungsmedien auf der Platte werden durch den oben erwähnten Eintrag **maint.backup_retention_days** der Tabelle **base.tblConfigValue** gesteuert. Manchmal besteht Bedarf, für einzelne Datenbanken individuelle Vorhaltezeiträume zu verwenden: bspw. für sehr kleine DBs kann man mehr, für sehr große - weniger Tage vorhalten. In diesem Fall kann man einen Eintrag mit dem Namen der Datenbank und dem gewünschten Vorhaltezeitraum in der Tabelle **base.tblIndividualBackupSetting** erstellen.
