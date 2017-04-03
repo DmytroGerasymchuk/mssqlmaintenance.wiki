@@ -4,20 +4,20 @@ Das Projekt realisiert in T-SQL-Code (und nicht nur) das Verfahrensframework **M
 # Was ist "Database Administration Lifecycle"?
 Darunter versteht man die Abschnitte, welche in einem Datenbank-System nacheinander oder z. T. parallel auftreten:
 
-# Einrichtung
+## Einrichtung
 * SQL Server, SQL Server Client
 * nach Best Practices / Richtlinien
 
-# Wartung
+## Wartung
 * Standardisierte automatische Wartung
 * **MSSQL*Maintenance** stellt [Routinen für Standard-Aufgaben und automatische Wartungs-Jobs](Documentation) zur Verfügung
 
-# Verwaltung
+## Verwaltung
 * Umfassende Überwachung und Auswertung
 * Durch Management Data Warehouse (MDW), Traces (PerfMon und Extended Events), Alerts
 * **MSSQL*Maintenance** stellt zusätzliche MDW-Kollektoren, standarisierte Traces und wichtigste Alerts bereit
 
-# Performance-Monitoring und -Optimierung
+## Performance-Monitoring und -Optimierung
 * **MSSQL*Maintenance** stellt Routinen bereit, welche die Analyse der durch Dynamic Management Views und MDW verfügbaren Informationen vereinheitlichen und vereinfachen
 
 # Ursprungsideen
