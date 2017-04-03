@@ -11,16 +11,16 @@ Bei der Installation werden standardmäßig folgende Jobs eingerichtet (hier sin
 
 |Job-Name|Ab Rel.|Aktiv per Default?|Funktion|Ruft auf|Standard-Schedules|
 |-|-|-|-|-|-|
-|<Sub>Backup: System DBs: Full</Sub>|0.4|Nein|<Sub>Vollsicherung der System-Datenbanken</Sub>|[maint](maint).usp_backup|Täglich 21:00|
-|<Sub>Backup: User DBs: Full</Sub>|0.4|Nein|<Sub>Vollsicherung aller Benutzer-Datenbanken</Sub>|[maint](maint).usp_backup|Täglich 22:00|
-|<Sub>Backup: User DBs: Log</Sub>|0.4|Nein|<Sub>TX-Log-Sicherung, falls zutrifft, aller Benutzer-Datenbanken</Sub>|[maint](maint).usp_backup|Täglich zwischen 01:00 und 21:30, alle 30 Minuten|
-|<Sub>Check Database (User DBs)</Sub>|0.4|Nein|<Sub>Prüfung der Konsistenz aller Benutzer-Datenbanken</Sub>|[maint](maint).usp_db_check|Samstags 18:00|
-|<Sub>Check Policies</Sub>|0.5|Ja|<Sub>Prüfung der Best-Practices- und Betriebs-Richtlinien</Sub>|[pol](pol).usp_check|Täglich 00:05|
-|<Sub>Cycle Error Log</Sub>|0.5|Ja|<Sub>Tägliches Rotieren des SQL Server-Logs|sp_cycle_errorlog</Sub>|Täglich 00:00|
-|<Sub>Disk Space Check</Sub>|0.3|**Ja**|<Sub>Prüft verfügbaren Festplattenplatz</Sub>|WMIC.EXE und [tools](tools).usp_disk_space_check|alle 4 Stunden|
-|<Sub>History Cleanup</Sub>|0.4|**Ja**|<Sub>Bereinigt diverse System-Historie-Einträge</Sub>|[maint](maint).usp_history_cleanup|Täglich 23:00|
-|<Sub>Index Maintenance (User DBs)</Sub>|0.4|Nein|<Sub>Führt Index-Wartung für alle Benutzer-Datenbanken durch.</Sub>|[maint](maint).usp_index_maint|Täglich 20:00|
-|<Sub>Update Stats (User DBs)</Sub>|0.3|**Ja**|<Sub>Aktualisiert Statistiken aller Benutzer-Datenbanken</Sub>|[maint](maint).usp_updatestats|**Day Start**: um 07:00 _und_ **Day End**: um 19:00|
+|<Sub>Backup: System DBs: Full</Sub>|0.4|Nein|<Sub>Vollsicherung der System-Datenbanken</Sub>|[maint](maint).usp_backup|<Sub>Täglich 21:00</Sub>|
+|<Sub>Backup: User DBs: Full</Sub>|0.4|Nein|<Sub>Vollsicherung aller Benutzer-Datenbanken</Sub>|[maint](maint).usp_backup|<Sub>Täglich 22:00</Sub>|
+|<Sub>Backup: User DBs: Log</Sub>|0.4|Nein|<Sub>TX-Log-Sicherung, falls zutrifft, aller Benutzer-Datenbanken</Sub>|[maint](maint).usp_backup|<Sub>Täglich zwischen 01:00 und 21:30, alle 30 Minuten</Sub>|
+|<Sub>Check Database (User DBs)</Sub>|0.4|Nein|<Sub>Prüfung der Konsistenz aller Benutzer-Datenbanken</Sub>|[maint](maint).usp_db_check|<Sub>Samstags 18:00</Sub>|
+|<Sub>Check Policies</Sub>|0.5|Ja|<Sub>Prüfung der Best-Practices- und Betriebs-Richtlinien</Sub>|[pol](pol).usp_check|<Sub>Täglich 00:05</Sub>|
+|<Sub>Cycle Error Log</Sub>|0.5|Ja|<Sub>Tägliches Rotieren des SQL Server-Logs|sp_cycle_errorlog</Sub>|<Sub>Täglich 00:00</Sub>|
+|<Sub>Disk Space Check</Sub>|0.3|**Ja**|<Sub>Prüft verfügbaren Festplattenplatz</Sub>|WMIC.EXE und [tools](tools).usp_disk_space_check|<Sub>alle 4 Stunden</Sub>|
+|<Sub>History Cleanup</Sub>|0.4|**Ja**|<Sub>Bereinigt diverse System-Historie-Einträge</Sub>|[maint](maint).usp_history_cleanup|<Sub>Täglich 23:00</Sub>|
+|<Sub>Index Maintenance (User DBs)</Sub>|0.4|Nein|<Sub>Führt Index-Wartung für alle Benutzer-Datenbanken durch.</Sub>|[maint](maint).usp_index_maint|<Sub>Täglich 20:00</Sub>|
+|<Sub>Update Stats (User DBs)</Sub>|0.3|**Ja**|<Sub>Aktualisiert Statistiken aller Benutzer-Datenbanken</Sub>|[maint](maint).usp_updatestats|<Sub>**Day Start**: um 07:00 _und_ **Day End**: um 19:00</Sub>|
 
 ## Ablauf auf der Zeitachse <a id="Ablauf-auf-der-Zeitachse"/>
 |Uhrzeit|Täglich Wied. (1)|Täglich Wied. (2)|Täglich|Samstags|
