@@ -2,3 +2,4 @@
 * [Documentation](Documentation)
   * [Assessment](Assessment)
   * [Installation](Installation)
+  * [Upgrade](Upgrade)
