@@ -36,7 +36,7 @@ Ggf. Name der Datenbank, f&uuml;r welche die detaillierten Infos gezeigt werden 
 <p>0.4</p>
 </td>
 <td><Sub>Als Nachfolger der Standard-SQL Server-Routinen sp_who und sp_who2 zeigt diese Prozedur die detaillierten Informationen &uuml;ber die vorhandenen Sitzungen und laufende Abfragen.</Sub></td>
-<td>
+<td><Sub>
 <p><strong>@ActiveOnly</strong> = 0<strong><br>
 @ProgramNamePattern</strong> = '%'<br>
 <strong>@DBNamePattern</strong> = '%'<br>
@@ -46,7 +46,7 @@ Ggf. Name der Datenbank, f&uuml;r welche die detaillierten Infos gezeigt werden 
 ActiveOnly hilft, nur die aktiven&nbsp;Sitzungen (mit laufenden Abfragen) auszufiltern.<br>
 <br>
 Die restlichen Patterns-Argumente filtern Sitzungen &uuml;ber LIKE nach entsprechenden Attributen.</p>
-</td>
+</Sub></td>
 </tr>
 
 <tr>
