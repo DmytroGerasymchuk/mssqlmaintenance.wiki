@@ -75,7 +75,7 @@ Im Falle der Verwendung der Datenbank-Namen-Patterns als Parameter einer Routine
 <td>0.4</td>
 <td><Sub>F&uuml;hrt die angeforderte Sicherung aus (Full /&nbsp;Differential / TX-Log) auf Disk. Dabei erstellt alle notwendigen Verzeichnisse, pr&uuml;ft ggf. Backup-Medien, arbeitet - wenn erforderlich - mit einem Zwischenverzeichnis, und anschlie&szlig;end f&uuml;hrt
  intelligente Bereinigung der Backup-Dateien aus, ausgehend von gesetztem Vorhaltezeitraum. Detaillierte Beschreibung s.
-<a href="./wiki/UspBackupDescription">hier</a>.</Sub></td>
+<a href="./UspBackupDescription">hier</a>.</Sub></td>
 <td>
 <p><Sub><strong>@DBNamePattern<br>
 @BackupMode</strong> = 'F'<strong><br>
