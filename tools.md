@@ -12,7 +12,7 @@
 </tr>
 
 <tr>
-<td>usp_db_info</td>
+<td><Sub>usp_db_info</Sub></td>
 <td>
 <p>SP</p>
 </td>
@@ -28,7 +28,7 @@ Ggf. Name der Datenbank, f&uuml;r welche die detaillierten Infos gezeigt werden 
 </tr>
 
 <tr>
-<td>usp_who3</td>
+<td><Sub>usp_who3</Sub></td>
 <td>
 <p>SP</p>
 </td>
@@ -50,7 +50,7 @@ Die restlichen Patterns-Argumente filtern Sitzungen &uuml;ber LIKE nach entsprec
 </tr>
 
 <tr>
-<td>usp_get_vlf_number</td>
+<td><Sub>usp_get_vlf_number</Sub></td>
 <td>
 <p>SP</p>
 </td>
@@ -64,7 +64,7 @@ Die restlichen Patterns-Argumente filtern Sitzungen &uuml;ber LIKE nach entsprec
 </tr>
 
 <tr>
-<td>usp_html_from_query</td>
+<td><Sub>usp_html_from_query</Sub></td>
 <td>
 <p>SP</p>
 </td>
@@ -81,7 +81,7 @@ Die restlichen Patterns-Argumente filtern Sitzungen &uuml;ber LIKE nach entsprec
 </tr>
 
 <tr>
-<td>usp_disk_space_check</td>
+<td><Sub>usp_disk_space_check</Sub></td>
 <td>
 <p>SP</p>
 </td>
@@ -96,7 +96,7 @@ Die restlichen Patterns-Argumente filtern Sitzungen &uuml;ber LIKE nach entsprec
 </tr>
 
 <tr>
-<td>udf_real_win_service_name</td>
+<td><Sub>udf_real_win_service_name</Sub></td>
 <td>
 <p>UDF</p>
 </td>
@@ -111,7 +111,7 @@ Die restlichen Patterns-Argumente filtern Sitzungen &uuml;ber LIKE nach entsprec
 </tr>
 
 <tr>
-<td>usp_service_info</td>
+<td><Sub>usp_service_info</Sub></td>
 <td>
 <p>SP</p>
 </td>
