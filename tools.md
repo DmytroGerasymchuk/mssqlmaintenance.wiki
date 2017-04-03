@@ -1,7 +1,7 @@
 <div class="wikidoc">
 <h1>Modul <strong>tools</strong></h1>
 <p>In diesem Modul sind die kleinen Routinen enthalten,&nbsp;die helfen, viele nicht kategorisierte Aufgaben im Alltag zu bew&auml;ltigen.</p>
-<table>
+<table width="100%">
 <tbody>
 <tr>
 <th>Routine</th>
