@@ -6,7 +6,7 @@ Um die Daten für einfachere Auswertung in eine Datei zu sammeln, wurden die Skr
 	* Skript auf das Zielsystem kopieren (egal wohin, geht auch auf Desktop).
 	* Skript mit ausreichenden Berechtigungen starten (per Maus-Doppelklick).
 	* Nach der Ausführung bleibt das Fenster bis zum Drücken einer beliebigen Taste offen. Es sollten im Fenster keine Fehlermeldungen vorhanden sein.
-	* In demselben Verzeichnis, wo die CMD-Datei liegt, ist jetzt nun die Ausgabe-Datei {"sys_info_"}**COMPUTERNAME** erstellt worden.
+	* In demselben Verzeichnis, wo die CMD-Datei liegt, ist jetzt nun die Ausgabe-Datei sys_info_**COMPUTERNAME** erstellt worden.
 * **server_info.sql** - gibt Auskunft über eine [SQL Server-Instanz](#serverinfo)
 	* Eine Verbindung mit dem Ziel-SQL-Server herstellen mit einem Login, der zu SYSADMIN-Rolle gehört, bspw. öffnen Sie ein neues Abfragefenster in SSMS mit "SA"-Login.
 	* Ausgabe in Text umleiten (Ctrl-T) und Skript ausführen.
