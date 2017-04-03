@@ -10,7 +10,7 @@ Darunter versteht man die Abschnitte, welche in einem Datenbank-System nacheinan
 
 # Wartung
 * Standardisierte automatische Wartung
-* **MSSQL*Maintenance** stellt Routinen für Standard-Aufgaben und automatische Wartungs-Jobs zur Verfügung
+* **MSSQL*Maintenance** stellt [Routinen für Standard-Aufgaben und automatische Wartungs-Jobs](Documentation) zur Verfügung
 
 # Verwaltung
 * Umfassende Überwachung und Auswertung
