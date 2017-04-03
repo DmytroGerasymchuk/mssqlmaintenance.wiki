@@ -89,7 +89,7 @@ Die restlichen Patterns-Argumente filtern Sitzungen &uuml;ber LIKE nach entsprec
 <p>0.4</p>
 </td>
 <td><Sub>Importiert die XML-Ausgabe einer externen WMI-Abfrage &uuml;ber Disk-Volume-Belegung und pr&uuml;ft sie auf das &Uuml;berschreiten der zul&auml;ssigen Grenzen. Verschickt einen Alert-Bericht per Mail, falls erforderlich. Diese Routine ist als 2. Schritt
- des entsprechenden&nbsp;<a href="./wikipage?title=SQLAgentJobs">SQL Agent-Jobs</a> zu betrachten.</Sub></td>
+ des entsprechenden&nbsp;<a href="./SQLAgentJobs">SQL Agent-Jobs</a> zu betrachten.</Sub></td>
 <td>
 <p><Sub><strong>@SendMail</strong> = 1</Sub></p>
 </td>
@@ -119,7 +119,7 @@ Die restlichen Patterns-Argumente filtern Sitzungen &uuml;ber LIKE nach entsprec
 <p>0.5</p>
 </td>
 <td><Sub>Gibt die Informationen &uuml;ber einen SQL Server-/SQL-Agent-Windows-Service zur&uuml;ck wie Real-Name, Auto-Start, Startup-Account. Wird intern verwendet (aus dem
-<a href="./wikipage?title=pol">pol</a>-Modul).</Sub></td>
+<a href="./pol">pol</a>-Modul).</Sub></td>
 <td>
 <p><Sub><strong>@FullNameIfDefaultInstance<br>
 @PrefixIfNamedInstance<br>
