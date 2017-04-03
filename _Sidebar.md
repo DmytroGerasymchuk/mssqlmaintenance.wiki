@@ -3,3 +3,4 @@
   * [Assessment](Assessment)
   * [Installation](Installation)
   * [Upgrade](Upgrade)
+  * [Operators](Operators)
