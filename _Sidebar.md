@@ -7,3 +7,5 @@
     * [Operators](Operators)
     * [Alerts](Alerts)
     * [file_ops](file_ops)
+    * Module
+      * [base](base)
