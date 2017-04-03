@@ -11,7 +11,7 @@
 <th>Parameter</th>
 </tr>
 <tr>
-<td style="font-size: 8pt">usp_db_info</td>
+<td style="font-size: 12pt">usp_db_info</td>
 <td>
 <p>SP</p>
 </td>
