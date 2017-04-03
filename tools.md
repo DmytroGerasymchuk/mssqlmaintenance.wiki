@@ -10,21 +10,23 @@
 <th>Zweck</th>
 <th>Parameter</th>
 </tr>
+
 <tr>
-<td style="font-size: 12pt">usp_db_info</td>
+<td>usp_db_info</td>
 <td>
 <p>SP</p>
 </td>
 <td>
 <p>0.4</p>
 </td>
-<td>Zeigt die wichtigsten Informationen aller Datenbanken in tabellarischer Form oder detaillierte Speicherverteilung einer einzelnen Datenbank.</td>
+<td><Sub>Zeigt die wichtigsten Informationen aller Datenbanken in tabellarischer Form oder detaillierte Speicherverteilung einer einzelnen Datenbank.</Sub></td>
 <td>
 <p><strong>@DBName</strong> = null<br>
 <br>
 Ggf. Name der Datenbank, f&uuml;r welche die detaillierten Infos gezeigt werden sollen.</p>
 </td>
 </tr>
+
 <tr>
 <td>usp_who3</td>
 <td>
@@ -33,7 +35,7 @@ Ggf. Name der Datenbank, f&uuml;r welche die detaillierten Infos gezeigt werden 
 <td>
 <p>0.4</p>
 </td>
-<td>Als Nachfolger der Standard-SQL Server-Routinen sp_who und sp_who2 zeigt diese Prozedur die detaillierten Informationen &uuml;ber die vorhandenen Sitzungen und laufende Abfragen.</td>
+<td><Sub>Als Nachfolger der Standard-SQL Server-Routinen sp_who und sp_who2 zeigt diese Prozedur die detaillierten Informationen &uuml;ber die vorhandenen Sitzungen und laufende Abfragen.</Sub></td>
 <td>
 <p><strong>@ActiveOnly</strong> = 0<strong><br>
 @ProgramNamePattern</strong> = '%'<br>
@@ -46,6 +48,7 @@ ActiveOnly hilft, nur die aktiven&nbsp;Sitzungen (mit laufenden Abfragen) auszuf
 Die restlichen Patterns-Argumente filtern Sitzungen &uuml;ber LIKE nach entsprechenden Attributen.</p>
 </td>
 </tr>
+
 <tr>
 <td>usp_get_vlf_number</td>
 <td>
@@ -54,11 +57,12 @@ Die restlichen Patterns-Argumente filtern Sitzungen &uuml;ber LIKE nach entsprec
 <td>
 <p>0.4</p>
 </td>
-<td>Gibt als numerischen Return-Result die Anzahl der VLF (Virtual Log Files) im Transaktionsprotokoll der angegebenen Datenbank.</td>
+<td><Sub>Gibt als numerischen Return-Result die Anzahl der VLF (Virtual Log Files) im Transaktionsprotokoll der angegebenen Datenbank.</Sub></td>
 <td>
 <p><strong>@DBName</strong></p>
 </td>
 </tr>
+
 <tr>
 <td>usp_html_from_query</td>
 <td>
@@ -67,14 +71,15 @@ Die restlichen Patterns-Argumente filtern Sitzungen &uuml;ber LIKE nach entsprec
 <td>
 <p>0.4</p>
 </td>
-<td>F&uuml;hrt eine SELECT-Abfrage aus und formatiert das Ergebnis in einen String als HTML-Tabelle. Oder formatiert auf dieselbe Art und Weise bereits als XML vorliegenden Ergebnisse. In diesem Fall muss SELECT vorher mit
-<strong>for xml raw, type, elements xsinil</strong> ausgef&uuml;hrt werden.</td>
+<td><Sub>F&uuml;hrt eine SELECT-Abfrage aus und formatiert das Ergebnis in einen String als HTML-Tabelle. Oder formatiert auf dieselbe Art und Weise bereits als XML vorliegenden Ergebnisse. In diesem Fall muss SELECT vorher mit
+<strong>for xml raw, type, elements xsinil</strong> ausgef&uuml;hrt werden.</Sub></td>
 <td>
 <p><strong>@Query<br>
 @HTML</strong> output<br>
 <strong>@QueryIsXmlResult</strong> = 0</p>
 </td>
 </tr>
+
 <tr>
 <td>usp_disk_space_check</td>
 <td>
@@ -83,12 +88,13 @@ Die restlichen Patterns-Argumente filtern Sitzungen &uuml;ber LIKE nach entsprec
 <td>
 <p>0.4</p>
 </td>
-<td>Importiert die XML-Ausgabe einer externen WMI-Abfrage &uuml;ber Disk-Volume-Belegung und pr&uuml;ft sie auf das &Uuml;berschreiten der zul&auml;ssigen Grenzen. Verschickt einen Alert-Bericht per Mail, falls erforderlich. Diese Routine ist als 2. Schritt
- des entsprechenden&nbsp;<a href="./wikipage?title=SQLAgentJobs">SQL Agent-Jobs</a> zu betrachten.</td>
+<td><Sub>Importiert die XML-Ausgabe einer externen WMI-Abfrage &uuml;ber Disk-Volume-Belegung und pr&uuml;ft sie auf das &Uuml;berschreiten der zul&auml;ssigen Grenzen. Verschickt einen Alert-Bericht per Mail, falls erforderlich. Diese Routine ist als 2. Schritt
+ des entsprechenden&nbsp;<a href="./wikipage?title=SQLAgentJobs">SQL Agent-Jobs</a> zu betrachten.</Sub></td>
 <td>
 <p><strong>@SendMail</strong> = 1</p>
 </td>
 </tr>
+
 <tr>
 <td>udf_real_win_service_name</td>
 <td>
@@ -97,12 +103,13 @@ Die restlichen Patterns-Argumente filtern Sitzungen &uuml;ber LIKE nach entsprec
 <td>
 <p>0.5</p>
 </td>
-<td>Gibt den tats&auml;chlichen Namen des Windows-Services zur&uuml;ck, ggf. mit Pr&auml;fix und &quot;$&quot;-Zeichen. Wird intern verwendet.</td>
+<td><Sub>Gibt den tats&auml;chlichen Namen des Windows-Services zur&uuml;ck, ggf. mit Pr&auml;fix und &quot;$&quot;-Zeichen. Wird intern verwendet.</Sub></td>
 <td>
 <p><strong>@FullNameIfDefaultInstance<br>
 @PrefixIfNamedInstance</strong></p>
 </td>
 </tr>
+
 <tr>
 <td>usp_service_info</td>
 <td>
@@ -111,8 +118,8 @@ Die restlichen Patterns-Argumente filtern Sitzungen &uuml;ber LIKE nach entsprec
 <td>
 <p>0.5</p>
 </td>
-<td>Gibt die Informationen &uuml;ber einen SQL Server-/SQL-Agent-Windows-Service zur&uuml;ck wie Real-Name, Auto-Start, Startup-Account. Wird intern verwendet (aus dem
-<a href="./wikipage?title=pol">pol</a>-Modul).</td>
+<td><Sub>Gibt die Informationen &uuml;ber einen SQL Server-/SQL-Agent-Windows-Service zur&uuml;ck wie Real-Name, Auto-Start, Startup-Account. Wird intern verwendet (aus dem
+<a href="./wikipage?title=pol">pol</a>-Modul).</Sub></td>
 <td>
 <p><strong>@FullNameIfDefaultInstance<br>
 @PrefixIfNamedInstance<br>
@@ -122,6 +129,7 @@ Die restlichen Patterns-Argumente filtern Sitzungen &uuml;ber LIKE nach entsprec
 @Startup_account </strong>output</p>
 </td>
 </tr>
+
 </tbody>
 </table>
 </div><div class="ClearBoth"></div>
