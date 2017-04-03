@@ -10,6 +10,9 @@
     * Module
       * [base](base)
       * [tools](tools)
+      * [maint](maint)
+      * [jobs](jobs)
+      * [pol](pol)
     * [SQL Agent-Jobs](SQLAgentJobs)
     * Diverses
       * [DB Name Patterns](DB-Name-Patterns)
