@@ -4,6 +4,7 @@
 * [Ursprungsideen](#Ideas)
 * [Prüfung der Policies](#Checks)
 * [Definition der Policies](#Defs)
+* [Konfiguration](#Config)
 
 ## Ursprungsideen <a id="Ideas"/>
 
@@ -56,7 +57,7 @@ Dezeit werden in Rahmen von MSSQL*Maintenance folgende Policies erstellt und gep
 |<Sub>19</Sub>|<Sub>Housekeeping: orphaned exclusions</Sub>|<Sub>Es wird geprüft, ob Eintragungen in der Tabelle <strong>pol.tblProcessingExclusion</strong> oder in der Tabelle <strong>pol.tblIndividualBackupSetting</strong> existieren, aber die entspechenden Datenbanken in der Instanz in Wirklichkeit gar nicht vorhanden sind.</Sub>|<Sub>Server</Sub>|<Sub></Sub>|
 |<Sub>20</Sub>|<Sub>Housekeeping: unneeded exclusions</Sub>|<Sub>Die Richtlinie 3 definiert, dass "DB collation must be = server collation". Wenn es vorab konfiguriert wurde, dass die Instanz einige SharePoint-Datenbanken enthält, so sind die Ausschlüsse für Richtlinie 3 für die Datenbanken mit der Collation-Einstellung "Latin1_General_CI_AS_KS_WS" nicht mehr erforderlich.</Sub>|<Sub>Server</Sub>|<Sub></Sub>|
 |<Sub>21</Sub>|<Sub>Fatal Errors</Sub>|<Sub>Bestimmte Ereignisse sind unzulässig. Hierfür muss ERRORLOG-Protokoll des SQL Servers (aktives und ggf. letztes inaktives) analysiert werden (bspw. durch Aufrug von „xp_readerrorlog“). Es muss zumindest nach folgenden Pattern gesucht werden:<br/>%DBCC database corruption%<br/>%Stack Dump%SQLDump%<br/></Sub>|<Sub>Server</Sub>|<Sub></Sub>|
-|<Sub>22</Sub>|<Sub>Job step log names</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>22</Sub>|<Sub>Job step log names</Sub>|<Sub>Die Namen der Protokoll-Dateien der Job-Steps, falls angegeben, müssen bestimmten Namenskonvention entsprechen. Vgl. UDF "udf_standard_log_name" im Modul [Jobs](Jobs).</Sub>|<Sub>Server</Sub>|<Sub></Sub>|
 |<Sub>23</Sub>|<Sub>Job category</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
 |<Sub>24</Sub>|<Sub>Job notification</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
 |<Sub>25</Sub>|<Sub>Performance issues</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
@@ -64,3 +65,10 @@ Dezeit werden in Rahmen von MSSQL*Maintenance folgende Policies erstellt und gep
 |<Sub>27</Sub>|<Sub>Mirroring: DB must be mirrored</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
 |<Sub>28</Sub>|<Sub>Mirroring: Must be up and running</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
 |<Sub>29</Sub>|<Sub>Mirroring: Configuration</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
+
+## Konfiguration <a id="Config"/>
+
+Policies werden durch einige Konfigurations-Einträge in der Tabelle **base.tblConfigValue** gesteuert:
+
+|Eintrag|Bedeutung|Default-Wert|Kommentar|
+|-|-|-|-|
