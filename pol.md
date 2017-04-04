@@ -40,27 +40,27 @@ Dezeit werden in Rahmen von MSSQL*Maintenance folgende Policies erstellt und gep
 |<Sub>3</Sub>|<Sub>DB collation must be = server collation</Sub>|<Sub></Sub>|<Sub></Sub>|
 |<Sub>4</Sub>|<Sub>DB compat. level must be = server Level</Sub>|<Sub></Sub>|<Sub></Sub>|
 |<Sub>5</Sub>|<Sub>Last backup may not be too old</Sub>|<Sub></Sub>|<Sub></Sub>|
-|<Sub>6</Sub>|<Sub>AutoClose must be turned off</Sub>|<Sub></Sub>| |
-|<Sub>7</Sub>|<Sub>AutoShrink must be turned off</Sub>|<Sub></Sub>| |
-|<Sub>8</Sub>|<Sub>Recovery model may not be SIMPLE</Sub>|<Sub></Sub>| |
-|<Sub>9</Sub>|<Sub>All databases should be ONLINE</Sub>|<Sub></Sub>| |
-|<Sub>10</Sub>|<Sub>Services startup</Sub>|<Sub></Sub>| |
-|<Sub>11</Sub>|<Sub>Services accounts</Sub>|<Sub></Sub>| |
-|<Sub>12</Sub>|<Sub>Priority boost</Sub>|<Sub></Sub>| |
-|<Sub>13</Sub>|<Sub>Instance Name</Sub>|<Sub></Sub>| |
-|<Sub>14</Sub>|<Sub>User databases check Job</Sub>|<Sub></Sub>| |
-|<Sub>15</Sub>|<Sub><strong>Unbelegt.</strong></Sub>|<Sub></Sub>| |
-|<Sub>16</Sub>|<Sub>max degree of parallelism</Sub>|<Sub></Sub>| |
-|<Sub>17</Sub>|<Sub>SA account</Sub>|<Sub></Sub>| |
-|<Sub>18</Sub>|<Sub>Number of Virtual Log Files</Sub>|<Sub></Sub>| |
-|<Sub>19</Sub>|<Sub>Housekeeping: orphaned exclusions</Sub>|<Sub></Sub>| |
-|<Sub>20</Sub>|<Sub>Housekeeping: unneeded exclusions</Sub>|<Sub></Sub>| |
-|<Sub>21</Sub>|<Sub>Fatal Errors</Sub>|<Sub></Sub>| |
-|<Sub>22</Sub>|<Sub>Job step log names</Sub>|<Sub></Sub>| |
-|<Sub>23</Sub>|<Sub>Job category</Sub>|<Sub></Sub>| |
-|<Sub>24</Sub>|<Sub>Job notification</Sub>|<Sub></Sub>| |
-|<Sub>25</Sub>|<Sub>Performance issues</Sub>|<Sub></Sub>| |
-|<Sub>26</Sub>|<Sub>Arithmetic Abort</Sub>|<Sub></Sub>| |
-|<Sub>27</Sub>|<Sub>Mirroring: DB must be mirrored</Sub>|<Sub></Sub>| |
-|<Sub>28</Sub>|<Sub>Mirroring: Must be up and running</Sub>|<Sub></Sub>| |
-|<Sub>29</Sub>|<Sub>Mirroring: Configuration</Sub>|<Sub></Sub>| |
+|<Sub>6</Sub>|<Sub>AutoClose must be turned off</Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>7</Sub>|<Sub>AutoShrink must be turned off</Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>8</Sub>|<Sub>Recovery model may not be SIMPLE</Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>9</Sub>|<Sub>All databases should be ONLINE</Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>10</Sub>|<Sub>Services startup</Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>11</Sub>|<Sub>Services accounts</Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>12</Sub>|<Sub>Priority boost</Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>13</Sub>|<Sub>Instance Name</Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>14</Sub>|<Sub>User databases check Job</Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>15</Sub>|<Sub><strong>Unbelegt.</strong></Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>16</Sub>|<Sub>max degree of parallelism</Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>17</Sub>|<Sub>SA account</Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>18</Sub>|<Sub>Number of Virtual Log Files</Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>19</Sub>|<Sub>Housekeeping: orphaned exclusions</Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>20</Sub>|<Sub>Housekeeping: unneeded exclusions</Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>21</Sub>|<Sub>Fatal Errors</Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>22</Sub>|<Sub>Job step log names</Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>23</Sub>|<Sub>Job category</Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>24</Sub>|<Sub>Job notification</Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>25</Sub>|<Sub>Performance issues</Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>26</Sub>|<Sub>Arithmetic Abort</Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>27</Sub>|<Sub>Mirroring: DB must be mirrored</Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>28</Sub>|<Sub>Mirroring: Must be up and running</Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>29</Sub>|<Sub>Mirroring: Configuration</Sub>|<Sub></Sub>|<Sub></Sub>|
