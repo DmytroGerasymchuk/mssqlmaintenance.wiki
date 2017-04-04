@@ -36,7 +36,9 @@ Jede einzelne Policy wird durch folgende Attribute definiert:
 * Name des Moduls (einer gespeicherten Prozedur), welches die eigentliche Prüfung durchführt
 * Exclusions-Liste (gilt für Datenbank-Level-Policies: welche Datenbanken nach Name oder LIKE-Pattern sollen aus der Prüfung ausgeschlossen werden?)
 
-Dezeit werden in Rahmen von MSSQL*Maintenance folgende Policies erstellt und geprüft:
+Die registrierten Policies sind in der Tabelle **pol.tblRegistry** eingetragen. Die Exclusions sind in der Tabelle **pol.tblProcessingExclusion** zu finden.
+
+Dezeit werden in Rahmen von <strong>MSSQL*Maintenance</strong> folgende Policies erstellt und geprüft:
 
 |Number|Name|Begründung|Level|Exclusions|
 |-|-|-|-|-|
