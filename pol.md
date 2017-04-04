@@ -45,9 +45,9 @@ Dezeit werden in Rahmen von MSSQL*Maintenance folgende Policies erstellt und gep
 |<Sub>8</Sub>|<Sub>Recovery model may not be SIMPLE</Sub>|<Sub>Um sowohl Point-In-Time-Restore zu ermöglichen als auch Datenverluste zu minimieren, sollten alle produktiven Datenbanken FULL oder BULK_LOGGED – Wiederherstellungsmodell nutzen.</Sub>|<Sub>DB</Sub>|<Sub></Sub>|
 |<Sub>9</Sub>|<Sub>All databases should be ONLINE</Sub>|<Sub>Die Datenbanken sollten nur in Ausnahmefällen, z. B. für eine kurze Wartung, auf „OFFLINE“ gesetzt werden.</Sub>|<Sub>DB</Sub>|<Sub></Sub>|
 |<Sub>10</Sub>|<Sub>Services startup</Sub>|<Sub>SQL Server und SQL Server Agent-Dienste sollten auf einem Standalone-Server immer Startup Type = "Automatic" und in einem Cluster = "Manual" haben.</Sub>|<Sub>Server</Sub>|<Sub></Sub>|
-|<Sub>11</Sub>|<Sub>Services accounts</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
-|<Sub>12</Sub>|<Sub>Priority boost</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
-|<Sub>13</Sub>|<Sub>Instance Name</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>11</Sub>|<Sub>Services accounts</Sub>|<Sub>SQL Server und SQL Server Agent-Dienste sollten immer unter einem Named-Account laufen (nicht LocalSystem, nicht LocalService, nicht NetworkService!). Grund hierfür sind Sicherheitsbedenken und eventuelle Netzwerk-Kommunikationsprobleme.</Sub>|<Sub>Server</Sub>|<Sub></Sub>|
+|<Sub>12</Sub>|<Sub>Priority boost</Sub>|<Sub>Die Option „Boost SQL Server priority“ dürfte normalerweise nicht gesetzt werden, denn dies führt zu Steigerung der Ausführungspriorität des SQL Server-Prozesses und kann CPU-Zeit den anderen Prozessen entreißen, wie einige Windows-Kernprozesse oder Disk-Treiber, was zum Stillstand bzw. Absturz des Systems führen kann.</Sub>|<Sub>Server</Sub>|<Sub></Sub>|
+|<Sub>13</Sub>|<Sub>Instance Name</Sub>|<Sub>Jede Instanz des SQL Servers muss über einen korrekt registrierten Namen verfügen (@@servername darf nicht NULL sein!). Zusätzlich muss der registrierte Name jeder Instanz  mit dem Namen der jeweiligen Hostmaschine anfangen.</Sub>|<Sub>Server</Sub>|<Sub></Sub>|
 |<Sub>14</Sub>|<Sub>User databases check Job</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
 |<Sub>15</Sub>|<Sub><strong>Unbelegt.</strong></Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
 |<Sub>16</Sub>|<Sub>max degree of parallelism</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
