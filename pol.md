@@ -48,11 +48,11 @@ Dezeit werden in Rahmen von MSSQL*Maintenance folgende Policies erstellt und gep
 |<Sub>11</Sub>|<Sub>Services accounts</Sub>|<Sub>SQL Server und SQL Server Agent-Dienste sollten immer unter einem Named-Account laufen (nicht LocalSystem, nicht LocalService, nicht NetworkService!). Grund hierfür sind Sicherheitsbedenken und eventuelle Netzwerk-Kommunikationsprobleme.</Sub>|<Sub>Server</Sub>|<Sub></Sub>|
 |<Sub>12</Sub>|<Sub>Priority boost</Sub>|<Sub>Die Option „Boost SQL Server priority“ dürfte normalerweise nicht gesetzt werden, denn dies führt zu Steigerung der Ausführungspriorität des SQL Server-Prozesses und kann CPU-Zeit den anderen Prozessen entreißen, wie einige Windows-Kernprozesse oder Disk-Treiber, was zum Stillstand bzw. Absturz des Systems führen kann.</Sub>|<Sub>Server</Sub>|<Sub></Sub>|
 |<Sub>13</Sub>|<Sub>Instance Name</Sub>|<Sub>Jede Instanz des SQL Servers muss über einen korrekt registrierten Namen verfügen (@@servername darf nicht NULL sein!). Zusätzlich muss der registrierte Name jeder Instanz  mit dem Namen der jeweiligen Hostmaschine anfangen.</Sub>|<Sub>Server</Sub>|<Sub></Sub>|
-|<Sub>14</Sub>|<Sub>User databases check Job</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>14</Sub>|<Sub>User databases check job</Sub>|<Sub>Job "MaintDB: Check Database (User DBs)" muss existieren und aktiv sein.</Sub>|<Sub>Server</Sub>|<Sub></Sub>|
 |<Sub>15</Sub>|<Sub><strong>Unbelegt.</strong></Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
-|<Sub>16</Sub>|<Sub>max degree of parallelism</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
-|<Sub>17</Sub>|<Sub>SA account</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
-|<Sub>18</Sub>|<Sub>Number of Virtual Log Files</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>16</Sub>|<Sub>max degree of parallelism</Sub>|<Sub>Der Wert der Server-Option "Max Degree of Parallelism" muss einer konfigurierten Vorgabe entsprechen.</Sub>|<Sub>Server</Sub>|<Sub></Sub>|
+|<Sub>17</Sub>|<Sub>SA account</Sub>|<Sub>"SA"-Account darf nicht deaktiviert sein. Zudem dürfen die Optionen "Enforce password policy" und "Enforce password expiration" für den "SA"-Account nicht gesetzt werden.</Sub>|<Sub>Server</Sub>|<Sub></Sub>|
+|<Sub>18</Sub>|<Sub>Number of Virtual Log Files</Sub>|<Sub>Empfehlung von Microsoft: aus Performance-Gründen darf die Anzahl der Fragmente (Virtual Log Files) des Transaktionsprotokolls die Zahl 50 nicht überschreiten. Prüfung: für jede betroffene Datenbank "dbcc loginfo('DATENBANKNAME')" ausführen und die Anzahl der zurück gegebenen Zeilen prüfen.</Sub>|<Sub>DB</Sub>|<Sub></Sub>|
 |<Sub>19</Sub>|<Sub>Housekeeping: orphaned exclusions</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
 |<Sub>20</Sub>|<Sub>Housekeeping: unneeded exclusions</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
 |<Sub>21</Sub>|<Sub>Fatal Errors</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
