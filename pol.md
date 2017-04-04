@@ -58,10 +58,10 @@ Dezeit werden in Rahmen von MSSQL*Maintenance folgende Policies erstellt und gep
 |<Sub>20</Sub>|<Sub>Housekeeping: unneeded exclusions</Sub>|<Sub>Die Richtlinie 3 definiert, dass "DB collation must be = server collation". Wenn es vorab konfiguriert wurde, dass die Instanz einige SharePoint-Datenbanken enthält, so sind die Ausschlüsse für Richtlinie 3 für die Datenbanken mit der Collation-Einstellung "Latin1_General_CI_AS_KS_WS" nicht mehr erforderlich.</Sub>|<Sub>Server</Sub>|<Sub></Sub>|
 |<Sub>21</Sub>|<Sub>Fatal Errors</Sub>|<Sub>Bestimmte Ereignisse sind unzulässig. Hierfür muss ERRORLOG-Protokoll des SQL Servers (aktives und ggf. letztes inaktives) analysiert werden (bspw. durch Aufrug von „xp_readerrorlog“). Es muss zumindest nach folgenden Pattern gesucht werden:<br/>%DBCC database corruption%<br/>%Stack Dump%SQLDump%<br/></Sub>|<Sub>Server</Sub>|<Sub></Sub>|
 |<Sub>22</Sub>|<Sub>Job step log names</Sub>|<Sub>Die Namen der Protokoll-Dateien der Job-Steps, falls angegeben, müssen bestimmten Namenskonvention entsprechen. Vgl. UDF "udf_standard_log_name" im Modul [Jobs](Jobs).</Sub>|<Sub>Server</Sub>|<Sub></Sub>|
-|<Sub>23</Sub>|<Sub>Job category</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
-|<Sub>24</Sub>|<Sub>Job notification</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
-|<Sub>25</Sub>|<Sub>Performance issues</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
-|<Sub>26</Sub>|<Sub>Arithmetic Abort</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>23</Sub>|<Sub>Job category</Sub>|<Sub>Alle SQL Agent-Jobs müssen einer Kategorie zugeordnet sein.</Sub>|<Sub>Server</Sub>|<Sub></Sub>|
+|<Sub>24</Sub>|<Sub>Job notification</Sub>|<Sub>Jeder SQL Agent-Job muss "On Failure" oder "On Completion" per Mail eine Benachrichtigung verschicken.</Sub>|<Sub>Server</Sub>|<Sub></Sub>|
+|<Sub>25</Sub>|<Sub>Performance issues</Sub>|<Sub>Das Vorhandensein der Patterns <strong>FlushCache: % for db %:%</strong> oder <strong>% I/O requests taking longer than 15 seconds</stong> im ERRORLOG des SQL Servers deutet auf Storage-bezogene Performance-Probleme hin, weil Checkpoints zu lange in Anspruch nehmen oder Disk-I/Os unmittelbar zu langsam sind.</Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>26</Sub>|<Sub>Arithmetic Abort</Sub>|<Sub>Option „Arithmetic Abort“ sollte lt. (Microsoft)[https://msdn.microsoft.com/en-us/library/ms190306(v=sql.110).aspx] immer gesetzt werden, ansonsten führt das zu Performance-Schwankungen durch falsche Ausführungspläne. Durch das Setzen der Option auf Datenbank-Ebene ist es sicher gestellt, dass auch für die Sessions, welche dies nicht explizit setzen, die Option aktiv ist.</Sub>|<Sub></Sub>|<Sub></Sub>|
 |<Sub>27</Sub>|<Sub>Mirroring: DB must be mirrored</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
 |<Sub>28</Sub>|<Sub>Mirroring: Must be up and running</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
 |<Sub>29</Sub>|<Sub>Mirroring: Configuration</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
