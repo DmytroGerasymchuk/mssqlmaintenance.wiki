@@ -16,9 +16,13 @@ Die Prüfung der Policies erolgt im Paket-Modus durch folgende Routine:
 
 |Routine|Typ|Parameter|
 |-|-|-|
-|usp_check|SP|<strong>TBD!</strong>|
+|usp_check|SP|<strong>@SendMail</strong> = 1<br/><strong>@PolicyFilter</strong> = null<br/><strong>@PolicyFilterInvertMatch</strong> = 0<br/>|
 
-Diese Routine wird täglich automatisch durch einen [SQL Agent-Job](SQLAgentJobs) aufgerufen.
+Die Routine wird täglich automatisch durch einen [SQL Agent-Job](SQLAgentJobs) aufgerufen.
+
+Standardmäßig werden alle aktiven Policies geprüft. Man kann aber durch Angabe der Policy-Nummern in einem Komma-separierten String im Parameter <strong>@PolicyFilter</strong> die Prüfung nur erwünschten Policies erzwingen.
+
+Sollte hingegen erwünscht sein, **alle** Policies mit **Ausnahme von einigen** zu prüfen, so gibt man die **nicht** erwünschten Policy-Nummern in **@PolicyFilter** an und setzt zudem **@PolicyFilterInvertMatch** auf **1**.
 
 ## Definition der Policies <a id="Defs"/>
 
