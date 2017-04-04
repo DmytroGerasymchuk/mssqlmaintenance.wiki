@@ -38,13 +38,13 @@ Dezeit werden in Rahmen von MSSQL*Maintenance folgende Policies erstellt und gep
 |<Sub>1</Sub>|<Sub>Autogrowth must be not in %</Sub>|<Sub>Autogrowth der Daten- und Log-Dateien muss immer in absoluten Werten (MB) angegeben werden, um vorhersagbares Verhalten zu gewährleisten.</Sub>|<Sub>DB</Sub>|<Sub></Sub>|
 |<Sub>2</Sub>|<Sub>Autogrowth must be 100 MB</Sub>|<Sub>Autogrowth-Wert muss auf 100 MB gesetzt werden. Der Wert ist passend für die meisten DBs – nicht zu groß und nicht zu klein. Wenn zu groß: Timeouts bei Wachstum; wenn zu klein: logische Fragmentierung des Mediums.</Sub>|<Sub>DB</Sub>|<Sub></Sub>|
 |<Sub>3</Sub>|<Sub>DB collation must be = server collation</Sub>|<Sub>I. d. R. muss jede Datenbank die gleiche Collation-Einstellung haben wie der Server, ansonsten sind z. B. Probleme mit den temporären Objekten, welche in TEMPDB abgelegt werden, möglich. Abweichung: bei SharePoint-Installationen haben die Datenbanken fast alle immer die Collation „Latin1_General_CI_AS_KS_WS“!</Sub>|<Sub>DB</Sub>|<Sub></Sub>|
-|<Sub>4</Sub>|<Sub>DB compat. level must be = server Level</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
-|<Sub>5</Sub>|<Sub>Last backup may not be too old</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
-|<Sub>6</Sub>|<Sub>AutoClose must be turned off</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
-|<Sub>7</Sub>|<Sub>AutoShrink must be turned off</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
-|<Sub>8</Sub>|<Sub>Recovery model may not be SIMPLE</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
-|<Sub>9</Sub>|<Sub>All databases should be ONLINE</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
-|<Sub>10</Sub>|<Sub>Services startup</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
+|<Sub>4</Sub>|<Sub>DB compat. level must be = server Level</Sub>|<Sub>Um alle Features des SQL Servers zu nutzen, sollten Datenbanken die gleiche Versionseinstellung wie der Server haben, ansonsten ist in den betroffenen DBs nur die Nutzung älterer Features gem. Einstellung möglich.</Sub>|<Sub>DB</Sub>|<Sub></Sub>|
+|<Sub>5</Sub>|<Sub>Last backup may not be too old</Sub>|<Sub>Weder letzter Full Backup noch (wenn anwendbar) letzter Log Backup dürfen älter als 2 Tage sein. Falls Full Backup doch zu alt ist, muss geprüft werden, ob stattdessen Differential Backup stattfand – dieser darf dann aber auch nicht älter als 2 Tage sein.</Sub>|<Sub>DB</Sub>|<Sub></Sub>|
+|<Sub>6</Sub>|<Sub>AutoClose must be turned off</Sub>|<Sub>Diese Einstellung führt dazu, dass eine Datenbank ständig heruntergefahren wird, wenn keine Verbindungen mit ihr bestehen, und wieder hoch, wenn eine Benutzersitzung damit arbeiten will. Das führt in der Praxis zum sinnlosen Mehraufwand und war nur für die Verwendung mit SQL Server Express-Engine auf sehr kleinen Rechnern gedacht.</Sub>|<Sub>DB</Sub>|<Sub></Sub>|
+|<Sub>7</Sub>|<Sub>AutoShrink must be turned off</Sub>|<Sub>Die AutoShrink-Ereignisse entstehen unkontrolliert zu beliebigen Zeiten, z. B. gerade während hoher Datenbankaktivität, was ggf. zur zusätzlichen Verzögerungen führen kann. Daher rät Microsoft von der Verwendung dieser Option ab.</Sub>|<Sub>DB</Sub>|<Sub></Sub>|
+|<Sub>8</Sub>|<Sub>Recovery model may not be SIMPLE</Sub>|<Sub>Um sowohl Point-In-Time-Restore zu ermöglichen als auch Datenverluste zu minimieren, sollten alle produktiven Datenbanken FULL oder BULK_LOGGED – Wiederherstellungsmodell nutzen.</Sub>|<Sub>DB</Sub>|<Sub></Sub>|
+|<Sub>9</Sub>|<Sub>All databases should be ONLINE</Sub>|<Sub>Die Datenbanken sollten nur in Ausnahmefällen, z. B. für eine kurze Wartung, auf „OFFLINE“ gesetzt werden.</Sub>|<Sub>DB</Sub>|<Sub></Sub>|
+|<Sub>10</Sub>|<Sub>Services startup</Sub>|<Sub>SQL Server und SQL Server Agent-Dienste sollten auf einem Standalone-Server immer Startup Type = "Automatic" und in einem Cluster = "Manual" haben.</Sub>|<Sub>Server</Sub>|<Sub></Sub>|
 |<Sub>11</Sub>|<Sub>Services accounts</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
 |<Sub>12</Sub>|<Sub>Priority boost</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
 |<Sub>13</Sub>|<Sub>Instance Name</Sub>|<Sub></Sub>|<Sub></Sub>|<Sub></Sub>|
