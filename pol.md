@@ -72,9 +72,9 @@ Policies werden durch einige Konfigurations-Einträge in der Tabelle **base.tblC
 
 |Eintrag|Bedeutung|Default-Wert|
 |-|-|-|
-|pol.required_maxdop|<Sub>Erwarteter Wert von "max degree of parallelism" für Policy 16.</Sub>|0|
-|pol.allowed_max_vlf|<Sub>Maximale Anzahl der erlaubten Virtual Log Files für Policy 18.</Sub>|50|
-|pol.allow_sharepoint|<Sub>Sind die SharePoint-Datenbanken im Server zu erwarten und darf somit DB-Collation "Latin1_General_CI_AS_KS_WS" vorkommen? Für Policies 3 und 20.</Sub>|0|
-|pol.mirr_safety_level|<Sub>Erlaubter "Safety Level" bei DB-Mirroring für Policy 29 (1=asynchronous, 2=synchronous).</Sub>|1|
-|pol.mirr_conn_timeout|<Sub>Erlaubter "Connection Timeout" bei DB-Mirroring für Policy 29.</Sub>|240|
-|pol.mirr_partner_name|<Sub>Erlaubter "Partner Name" bei DB-Mirroring für Policy 29.</Sub>|TCP://$$$NOTSET$$$:PORTNUMBER|
+|pol.required_maxdop|<Sub>Erwarteter Wert von "max degree of parallelism" für Policy 16.</Sub>|<Sub>0</Sub>|
+|pol.allowed_max_vlf|<Sub>Maximale Anzahl der erlaubten Virtual Log Files für Policy 18.</Sub>|<Sub>50</Sub>|
+|pol.allow_sharepoint|<Sub>Sind die SharePoint-Datenbanken im Server zu erwarten und darf somit DB-Collation "Latin1_General_CI_AS_KS_WS" vorkommen? Für Policies 3 und 20.</Sub>|<Sub>0</Sub>|
+|pol.mirr_safety_level|<Sub>Erlaubter "Safety Level" bei DB-Mirroring für Policy 29 (1=asynchronous, 2=synchronous).</Sub>|<Sub>1</Sub>|
+|pol.mirr_conn_timeout|<Sub>Erlaubter "Connection Timeout" bei DB-Mirroring für Policy 29.</Sub>|<Sub>240</Sub>|
+|pol.mirr_partner_name|<Sub>Erlaubter "Partner Name" bei DB-Mirroring für Policy 29.</Sub>|<Sub>TCP://$$$NOTSET$$$:PORTNUMBER</Sub>|
