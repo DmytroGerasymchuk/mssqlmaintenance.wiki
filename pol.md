@@ -38,7 +38,7 @@ Dezeit werden in Rahmen von MSSQL*Maintenance folgende Policies erstellt und gep
 |-|-|-|-|-|
 |<Sub>1</Sub>|<Sub>Autogrowth must be not in %</Sub>|<Sub>Autogrowth der Daten- und Log-Dateien muss immer in absoluten Werten (MB) angegeben werden, um vorhersagbares Verhalten zu gewährleisten.</Sub>|<Sub>DB</Sub>|<Sub>master</Sub>|
 |<Sub>2</Sub>|<Sub>Autogrowth must be 100 MB</Sub>|<Sub>Autogrowth-Wert muss auf 100 MB gesetzt werden. Der Wert ist passend für die meisten DBs – nicht zu groß und nicht zu klein. Wenn zu groß: Timeouts bei Wachstum; wenn zu klein: logische Fragmentierung des Mediums.</Sub>|<Sub>DB</Sub>|<Sub>master, msdb, <strong>MaintDB</strong>, ReportServer, ReportServerTempDB</Sub>|
-|<Sub>3</Sub>|<Sub>DB collation must be = server collation</Sub>|<Sub>I. d. R. muss jede Datenbank die gleiche Collation-Einstellung haben wie der Server, ansonsten sind z. B. Probleme mit den temporären Objekten, welche in TEMPDB abgelegt werden, möglich. Abweichung: bei SharePoint-Installationen haben die Datenbanken fast alle immer die Collation „Latin1_General_CI_AS_KS_WS“!</Sub>|<Sub>DB</Sub>|<Sub>ReportServer, ReportServerTempDB</Sub>|
+|<Sub>3</Sub>|<Sub>DB collation must be = server collation</Sub>|<Sub>I. d. R. muss jede Datenbank die gleiche Collation-Einstellung haben wie der Server, ansonsten sind z. B. Probleme mit den temporären Objekten, welche in TEMPDB abgelegt werden, möglich. Abweichung: bei SharePoint-Installationen haben die Datenbanken fast alle immer die Collation "Latin1_General_CI_AS_KS_WS"!</Sub>|<Sub>DB</Sub>|<Sub>ReportServer, ReportServerTempDB</Sub>|
 |<Sub>4</Sub>|<Sub>DB compat. level must be = server Level</Sub>|<Sub>Um alle Features des SQL Servers zu nutzen, sollten Datenbanken die gleiche Versionseinstellung wie der Server haben, ansonsten ist in den betroffenen DBs nur die Nutzung älterer Features gem. Einstellung möglich.</Sub>|<Sub>DB</Sub>|<Sub></Sub>|
 |<Sub>5</Sub>|<Sub>Last backup may not be too old</Sub>|<Sub>Weder letzter Full Backup noch (wenn anwendbar) letzter Log Backup dürfen älter als 2 Tage sein. Falls Full Backup doch zu alt ist, muss geprüft werden, ob stattdessen Differential Backup stattfand – dieser darf dann aber auch nicht älter als 2 Tage sein.</Sub>|<Sub>DB</Sub>|<Sub>tempdb</Sub>|
 |<Sub>6</Sub>|<Sub>AutoClose must be turned off</Sub>|<Sub>Diese Einstellung führt dazu, dass eine Datenbank ständig heruntergefahren wird, wenn keine Verbindungen mit ihr bestehen, und wieder hoch, wenn eine Benutzersitzung damit arbeiten will. Das führt in der Praxis zum sinnlosen Mehraufwand und war nur für die Verwendung mit SQL Server Express-Engine auf sehr kleinen Rechnern gedacht.</Sub>|<Sub>DB</Sub>|<Sub></Sub>|
@@ -70,5 +70,11 @@ Dezeit werden in Rahmen von MSSQL*Maintenance folgende Policies erstellt und gep
 
 Policies werden durch einige Konfigurations-Einträge in der Tabelle **base.tblConfigValue** gesteuert:
 
-|Eintrag|Bedeutung|Default-Wert|Kommentar|
-|-|-|-|-|
+|Eintrag|Bedeutung|Default-Wert|
+|-|-|-|
+|pol.required_maxdop|<Sub>Erwarteter Wert von "max degree of parallelism" für Policy 16.</Sub>|0|
+|pol.allowed_max_vlf|<Sub>Maximale Anzahl der erlaubten Virtual Log Files für Policy 18.</Sub>|50|
+|pol.allow_sharepoint|<Sub>Sind die SharePoint-Datenbanken im Server zu erwarten und darf somit DB-Collation "Latin1_General_CI_AS_KS_WS" vorkommen? Für Policies 3 und 20.</Sub>|0|
+|pol.mirr_safety_level|<Sub>Erlaubter "Safety Level" bei DB-Mirroring für Policy 29 (1=asynchronous, 2=synchronous).</Sub>|1|
+|pol.mirr_conn_timeout|<Sub>Erlaubter "Connection Timeout" bei DB-Mirroring für Policy 29.</Sub>|240|
+|pol.mirr_partner_name|<Sub>Erlaubter "Partner Name" bei DB-Mirroring für Policy 29.</Sub>|TCP://$$$NOTSET$$$:PORTNUMBER|
