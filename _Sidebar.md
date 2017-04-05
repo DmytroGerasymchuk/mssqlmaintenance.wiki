@@ -13,6 +13,7 @@
       * [maint](maint)
       * [jobs](jobs)
       * [pol](pol)
+      * [perf](perf)
     * [SQL Agent-Jobs](SQLAgentJobs)
   * [Traces](Traces)
   * Diverses
