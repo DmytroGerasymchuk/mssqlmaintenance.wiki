@@ -14,3 +14,7 @@ Es können folgende Kollektoren angelegt werden:
 ## Wartungs-Skripte
 
 MDW muss regelmäßig gewartet werden. Es muss sowohl eine einmalige Wartung durchgeführt als auch eine tägliche Wartung eingerichtet werden. Hierfür dienen die Muster-Skripte **mdw_maintenance_once.sql** und **mdw_maintenance_daily.sql**.
+
+## Auswertung
+
+Für eine einfachere Auswertung der geloggten Informationen können die entsprechenden Routinen im Modul [perf](perf), welche ab Release 0.99 enthalten sind, verwendet werden.
