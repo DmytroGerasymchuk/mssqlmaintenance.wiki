@@ -1,4 +1,9 @@
-# MDW-Kollektoren
+# Inhalte
+
+* [MDW-Kollektoren](#mdw)
+* [Extended-Events-Trace](#xe)
+
+# MDW-Kollektoren <a id="mdw"/>
 
 Die Skripte für das Anlegen der MDW-Kollektoren befinden sich in dem Verzeichnis **traces\mdw**.
 
@@ -19,7 +24,7 @@ MDW muss regelmäßig gewartet werden. Es muss sowohl eine einmalige Wartung dur
 
 Für eine einfachere Auswertung der geloggten Informationen können die entsprechenden Routinen im Modul [perf](perf), welche ab Release 0.99 enthalten sind, verwendet werden.
 
-# Extended-Events-Trace
+# Extended-Events-Trace <a id="xe"/>
 
 Das Skript für das Anlegen des XE-Traces befindet sich in dem Verzeichnis **traces\extended_events**.
 
