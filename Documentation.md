@@ -14,6 +14,7 @@
 		* [jobs](jobs): Routinen für Erleichterung der Arbeit mit SQL Agent-Jobs
 		* [pol](pol): Best Practices- und andere Policy-Prüfungen
 	* [SQL Agent-Jobs](SQLAgentJobs)
+* [Traces](Traces): MDW-Kollektoren, Extended-Events- und PrefMon-Traces
 * Diverses
 	* [DB Name Patterns](DB-Name-Patterns): verwendete Konventionen für Angabe der Patterns für Datenbank-Namen
 	* [usp_backup](UspBackupDescription): detaillierte Beschreibung der Funktionsweise und der Konfigurations-Einstellungen
