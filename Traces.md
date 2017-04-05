@@ -38,7 +38,7 @@ Durch Ausführung des Skriptes **mssql_maintenance_xe_trace.sql** wird ein Exten
 
 ## Allgemeines
 
-Es werden mittels zur Verfügung gestellten Mitteln zwei gebündelte Traces erstellt, für System- und SQL Server-Counters. Es werden die nach Best-Practices relevante Counters gesammelt. Für die Auswertung konsultieren Sie zuerst die entsprechende Literatur bzw. Kurs-Unterlagen von Microsoft.
+Es werden mittels zur Verfügung gestellten Mitteln zwei gebündelte Traces erstellt, für System- und SQL Server-Counters. Es werden die nach Best-Practices relevante Counters gesammelt.
 
 ## Installation
 
@@ -50,4 +50,14 @@ Anschließend wird die PerfMon-Vorlage mit Ihren Angaben "personalisiert" und in
 
 Man kann den Zustand der Traces in PerfMon einsehen. Dafür PerfMon starten, dann auf "Data Collector Sets" gehen, dann "User Defined". Darunter kann man "MSSQL Maintenance"-Set sehen mit zwei Traces: "System" und "SQLServer".
 
-Man sollte den Collector-Set manuell weder stoppen noch starten. Der Collector-Set hat einen Schedule, der die Sammlung der Werte täglich um 00:00 startet, und die Sammlung geht dann jede Minute bis 23:59.
+**Man sollte den Collector-Set manuell weder stoppen noch starten.** Der Collector-Set hat einen Schedule, der die Sammlung der Werte täglich um 00:00 in ein neues Tagesverzeichnis startet, und die Sammlung geht dann jede Minute bis 23:59. Durch Einstellungen des Data-Managers für diesen Collector-Set ist sicher gestellt, dass nur die letzten 14 Tagesverzeichnisse auf der Platte im Root-Verzeichnis liegen bleiben. Somit haben Sie eine Historie der Performance-Messungen für die letzten 14 Tage.
+
+**Es kann vorkommen, dass der Data-Manager von PerfMon nicht richtig funktioniert.** Dies kann der Fall sein, wenn das System bspw. mitten am Tag gebootet wurde o. Ä. Dann kann der Data-Manager die älteren Verzeichnisse nicht aufräumen, verhindert aber gleichzeitig, dass neue Tagesverzeichnisse erstellt werden. In diesem Fall werden neue Messungen nicht gestartet. Um das zu beheben, löschen Sie manuell einige der ältesten Tagesverzeichnisse.
+
+## Auswertung
+
+In jedem Tagesverzeichnis mit abgeschlossenen Messungen können Sie sowohl eine HTML-Berichts-Datei mit Zusammenfassung der Messungen sehen als auch die Dateien "System.blg" und "SQLServer.blg". Mit Doppelklick auf HTML-Datei können Sie diese im Internet-Browser betrachten. Mit Doppelklick auf der jeweiligen BLG-Datei wird diese im PerfMon für die Betrachtung der historisierten Werden eröffnet.
+
+Sie können die BLG-Dateien auch in SQL-Profiler bei Auswertung der SQL-Traces mit einbinden ().
+
+Für die genaue Auswertung konsultieren Sie bitte die entsprechende Literatur bzw. Kurs-Unterlagen von Microsoft.
