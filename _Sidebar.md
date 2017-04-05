@@ -14,6 +14,7 @@
       * [jobs](jobs)
       * [pol](pol)
     * [SQL Agent-Jobs](SQLAgentJobs)
-    * Diverses
-      * [DB Name Patterns](DB-Name-Patterns)
-      * [usp_backup](UspBackupDescription)
+* [Traces](Traces)
+* Diverses
+  * [DB Name Patterns](DB-Name-Patterns)
+  * [usp_backup](UspBackupDescription)
