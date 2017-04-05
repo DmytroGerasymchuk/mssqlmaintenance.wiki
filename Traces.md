@@ -58,6 +58,6 @@ Man kann den Zustand der Traces in PerfMon einsehen. Dafür PerfMon starten, dan
 
 In jedem Tagesverzeichnis mit abgeschlossenen Messungen können Sie sowohl eine HTML-Berichts-Datei mit Zusammenfassung der Messungen sehen als auch die Dateien "System.blg" und "SQLServer.blg". Mit Doppelklick auf HTML-Datei können Sie diese im Internet-Browser betrachten. Mit Doppelklick auf der jeweiligen BLG-Datei wird diese im PerfMon für die Betrachtung der historisierten Werden eröffnet.
 
-Sie können die BLG-Dateien auch in SQL-Server-Profiler bei Auswertung der SQL-Traces mit einbinden (über "File" / "Import Performance Data" und dann ggf. über "View" / "Performance Monitor Graph" einblenden).
+Sie können die BLG-Dateien auch in SQL-Server-Profiler bei Auswertung der SQL-Traces mit einbinden (über "File" / "Import Performance Data" und dann ggf. über "View" / "Performance Monitor Graph" ein- und ausblenden).
 
 Für die genaue Auswertung konsultieren Sie bitte die entsprechende Literatur bzw. Kurs-Unterlagen von Microsoft.
