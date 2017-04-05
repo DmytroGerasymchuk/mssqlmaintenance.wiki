@@ -2,6 +2,7 @@
 
 * [MDW-Kollektoren](#mdw)
 * [Extended-Events-Trace](#xe)
+* [PerfMon-Traces](#perfmon)
 
 # MDW-Kollektoren <a id="mdw"/>
 
@@ -32,3 +33,21 @@ Durch Ausführung des Skriptes **mssql_maintenance_xe_trace.sql** wird ein Exten
 * **blocked_process_report**: Blocking-Graph für Prozesse, welche länger als 15 Sekunden blockiert wurden
 * **wait_info**: Information darüber, dass ein Prozess länger als 15 Sekunden auf irgend etwas tatenlos warten musste
 * **xml_deadlock_report**: Deadlock-Graph über eine aufgetretene Deadlock-Situation
+
+# PerfMon-Traces <a id="perfmon"/>
+
+## Allgemeines
+
+Es werden mittels zur Verfügung gestellten Mitteln zwei gebündelte Traces erstellt, für System- und SQL Server-Counters. Es werden die nach Best-Practices relevante Counters gesammelt. Für die Auswertung konsultieren Sie zuerst die entsprechende Literatur bzw. Kurs-Unterlagen von Microsoft.
+
+## Installation
+
+Die Installations-Dateien befinden sich in dem Verzeichnis **traces\perfmon**. Sie müssen dieses Verzeichnis lokal auf die betroffene Maschine kopieren und dann die Datei **install_perfmon.cmd** starten. Sie werden gefragt, in welches Root-Verzeichnis die Traces geschrieben werden sollen, und auch für welche SQL Server-Instanz der Trace erstellt werden soll.
+
+Anschließend wird die PerfMon-Vorlage mit Ihren Angaben "personalisiert" und ins System eingelesen.
+
+## Betrieb
+
+Man kann den Zustand der Traces in PerfMon einsehen. Dafür PerfMon starten, dann auf "Data Collector Sets" gehen, dann "User Defined". Darunter kann man "MSSQL Maintenance"-Set sehen mit zwei Traces: "System" und "SQLServer".
+
+Man sollte den Collector-Set manuell weder stoppen noch starten. Der Collector-Set hat einen Schedule, der die Sammlung der Werte täglich um 00:00 startet, und die Sammlung geht dann jede Minute bis 23:59.
