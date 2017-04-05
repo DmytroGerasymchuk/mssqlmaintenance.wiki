@@ -13,7 +13,7 @@
 		* [maint](maint): Standardisierte Routinen für Wartungs-Aufgaben
 		* [jobs](jobs): Routinen für Erleichterung der Arbeit mit SQL Agent-Jobs
 		* [pol](pol): Best Practices- und andere Policy-Prüfungen
-		* [perf](perf): Routinen für Untersuchung der Performance-Probleme und Auswertung der Traces
+		* [perf](perf): Untersuchung der Performance-Probleme und Auswertung der Traces
 	* [SQL Agent-Jobs](SQLAgentJobs)
 * [Traces](Traces): MDW-Kollektoren, Extended-Events- und PrefMon-Traces
 * Diverses
