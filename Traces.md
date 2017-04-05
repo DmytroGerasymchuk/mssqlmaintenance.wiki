@@ -1,1 +1,16 @@
-Seite wird gerade erstellt!
+# MDW-Kollektoren
+
+Die Skripte für das Anlegen der MDW-Kollektoren befinden sich in dem Verzeichnis **traces\mdw**.
+
+## Zusätzliche Kollektoren
+
+Es können folgende Kollektoren angelegt werden:
+
+|Name|Zweck|Skript-Datei|Kommentar|
+|-|-|-|-|
+|<Sub>MSSQL*Maintenance Activity Trace</Sub>|<Sub>Logging der Aktivitäten</Sub>|<Sub>collector_activity.sql</Sub>|<Sub>Sammelt den Snapshot der aktiven User-Abfragen alle 5 Minuten (Zieltabelle: active_user_requests). Die Daten werden alle 15 Minuten in MDW hoch geladen.|
+|<Sub>MSSQL*Maintenance Config Trace</Sub>|<Sub>Logging der Konfigurations-Einstellungen</Sub>|<Sub>collector_config.sql</Sub>|<Sub>Sammelt ein Mal täglich den Snapshot der System-Tabellen aus MSDB (Zieltabellen: msdb_dbo_sysjobs, msdb_dbo_sysjobsteps).|
+
+## Wartungs-Skripte
+
+MDW muss regelmäßig gewartet werden. Es muss sowohl eine einmalige Wartung durchgeführt als auch eine tägliche Wartung eingerichtet werden. Hierfür dienen die Muster-Skripte **mdw_maintenance_once.sql** und **mdw_maintenance_daily.sql**.
