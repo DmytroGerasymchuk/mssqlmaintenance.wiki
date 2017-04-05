@@ -18,3 +18,12 @@ MDW muss regelmäßig gewartet werden. Es muss sowohl eine einmalige Wartung dur
 ## Auswertung
 
 Für eine einfachere Auswertung der geloggten Informationen können die entsprechenden Routinen im Modul [perf](perf), welche ab Release 0.99 enthalten sind, verwendet werden.
+
+# Extended-Events-Trace
+
+Das Skript für das Anlegen des XE-Traces befindet sich in dem Verzeichnis **traces\extended_events**.
+
+Durch Ausführung des Skriptes **mssql_maintenance_xe_trace.sql** wird ein Extended-Events-Trace **MSSQL*Maintenance** mit sinnvollen Speichereinstellungen angelegt. Im Trace werden die Ereignisse folgender Art protokolliert:
+* blocked_process_report: Blocking-Graph für Prozesse, welche länger als 15 Sekunden blockiert wurden
+* wait_info: Information darüber, dass ein Prozess länger als 15 Sekunden auf irgend etwas tatenlos warten musste
+* xml_deadlock_report: Deadlock-Graph über eine aufgetretene Deadlock-Situation
