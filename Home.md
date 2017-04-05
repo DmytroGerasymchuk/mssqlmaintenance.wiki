@@ -15,7 +15,7 @@ Darunter versteht man die Abschnitte, welche in einem Datenbank-System nacheinan
 ## Verwaltung
 * Umfassende Überwachung und Auswertung
 * Durch Management Data Warehouse (MDW), Traces (PerfMon und Extended Events), Alerts
-* **MSSQL*Maintenance** stellt zusätzliche MDW-Kollektoren, standarisierte Traces und wichtigste Alerts bereit
+* **MSSQL*Maintenance** stellt zusätzliche [MDW-Kollektoren, standarisierte Traces](Traces) und wichtigste [Alerts](Alerts) bereit
 
 ## Performance-Monitoring und -Optimierung
 * **MSSQL*Maintenance** stellt Routinen bereit, welche die Analyse der durch Dynamic Management Views und MDW verfügbaren Informationen vereinheitlichen und vereinfachen
@@ -27,11 +27,11 @@ Viele der Richtlinien und Best Practices, insbesondere für Installation und ans
 Im Wesentlichen besteht das Framework aus einer kleinen Wartungs-Datenbank, mit Default-Namen **MaintDB**, welche in jeder Managed-Instanz des SQL Servers eingerichtet wird.
 
 Die Einrichtung erfolgt automatisch durch einen interaktiven Installer in Form eines CMD-Skriptes. Bei der Installation wird sowohl die Datenbank eingerichtet als auch die folgenden Komponenten:
-* Operator für Benachrichtigungen
-* Standardisierte Alerts
-* Automatische Wartungs-Jobs
+* [Operator für Benachrichtigungen](Operators)
+* [Standardisierte Alerts](Alerts)
+* [Automatische Wartungs-Jobs](SQLAgentJobs)
 
 Durch separate Ausführung weiterer Skripte bzw. Verfahren können dann eingerichtet werden:
-* Zusätzliche MDW-Kollektoren
-* Extended Events-Trace
-* PerfMon-Traces für OS- und SQL Server-Performance-Counters
+* [Zusätzliche MDW-Kollektoren](Traces)
+* [Extended Events-Trace](Traces)
+* [PerfMon-Traces für OS- und SQL Server-Performance-Counters](Traces)
