@@ -6,7 +6,7 @@ Wenn eine Routine einen Parameter mit dem Namen **@DBNamePattern** erwartet, so 
 * `*system` = die System-Datenbanken master, model, msdb
 * `*user` = alle Benutzer-Datenbanken (`*` - `*system` - `tempdb`)
 * `list(dbname1,dbname2,…)`: die explizit aufgelisteten Datenbanken, getrennt durch Komma
-* `list($usefedinition)`: die Komma-getrennte Liste der Datenbank-Namen soll aus der Tabelle base.tblConfigValue gelesen werden, Wert-Name „base.database_list“
+* `list($usedefinition)`: die Komma-getrennte Liste der Datenbank-Namen soll aus der Tabelle base.tblConfigValue gelesen werden, Wert-Name „base.database_list“
 * `konkretername`: eine explizit namentlich erwähnte Datenbank
 Zuerst wird vor der Ausführung der entsprechenden Routine die Liste der betroffenen Datenbanken zusammen gestellt.
 
