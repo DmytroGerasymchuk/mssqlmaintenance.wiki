@@ -29,7 +29,7 @@ Für eine einfachere Auswertung der geloggten Informationen können die entsprec
 
 Das Skript für das Anlegen des XE-Traces befindet sich in dem Verzeichnis **traces\extended_events**.
 
-Durch Ausführung des Skriptes **mssql_maintenance_xe_trace.sql** wird ein Extended-Events-Trace **MSSQL*Maintenance** mit sinnvollen Speichereinstellungen angelegt. Im Trace werden die Ereignisse folgender Art protokolliert:
+Durch Ausführung des Skriptes **mssql_maintenance_xe_trace.sql** (für SQL Server 2014 und höher) bzw. **mssql_maintenance_xe_trace_SQL2012.sql** (für SQL Server 2012) wird ein Extended-Events-Trace **MSSQL*Maintenance** mit sinnvollen Speichereinstellungen angelegt. Im Trace werden die Ereignisse folgender Art protokolliert:
 * **blocked_process_report**: Blocking-Graph für Prozesse, welche länger als 15 Sekunden blockiert wurden
 * **wait_info**: Information darüber, dass ein Prozess länger als 15 Sekunden auf irgend etwas tatenlos warten musste
 * **xml_deadlock_report**: Deadlock-Graph über eine aufgetretene Deadlock-Situation
