@@ -119,6 +119,21 @@ Die Liste der m&ouml;glichen Werte f&uuml;r Parameter <strong>@Subsystem</strong
 </td>
 </tr>
 
+<tr>
+<td>
+<p><Sub>usp_wait_for_completion</Sub></p>
+</td>
+<td>SP</td>
+<td>0.994</td>
+<td>
+<p><Sub>Wartet, bis alle Jobs, deren Namen dem angegebenen LIKE-Pattern entsprechen, beendet sind. Die Wartezeit wird durch Timeout-Angabe begrenzt; ist diese Zeit überschritten, wird ein Fehler generiert.</Sub></p>
+</td>
+<td>
+<p><Sub><strong>@JobNameLikePattern<br>
+@MaximumWaitTimeMinutes</strong></Sub></p>
+</td>
+</tr>
+
 </tbody>
 </table>
 </div><div class="ClearBoth"></div>
