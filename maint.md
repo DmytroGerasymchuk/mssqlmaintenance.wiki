@@ -63,9 +63,9 @@ Im Falle der Verwendung der Datenbank-Namen-Patterns als Parameter einer Routine
 <td>usp_log_shrink</td>
 <td>SP</td>
 <td>0.994</td>
-<td><Sub>F&uuml;hrt DBCC SHRINKFILE für jede Transaktionsprotokoll-Datei der betroffenen Datenbanken aus.</Sub></td>
+<td><Sub>F&uuml;hrt DBCC SHRINKFILE zu der angegebenen Maximalgröße (in MB) für jede Transaktionsprotokoll-Datei der betroffenen Datenbanken aus.</Sub></td>
 <td>
-<p><Sub><strong>@DBNamePattern</strong></Sub></p>
+<p><Sub><strong>@DBNamePattern</strong><br/><strong>@MaxLogFileSize</strong></Sub></p>
 </td>
 </tr>
 
