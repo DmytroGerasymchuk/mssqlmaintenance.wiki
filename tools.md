@@ -130,6 +130,22 @@ Die restlichen Patterns-Argumente filtern Sitzungen &uuml;ber LIKE nach entsprec
 </td>
 </tr>
 
+<tr>
+<td><Sub>usp_mirroring</Sub></td>
+<td>
+<p>SP</p>
+</td>
+<td>
+<p>0.994</p>
+</td>
+<td><Sub>Zeigt den Status der gespiegelten Datenbanken. Nach Wunsch schaltet pausiert oder setzt fort das Mirroring für alle Datenbanken.</Sub></td>
+<td>
+<p><Sub>
+<strong>@Operation</strong> = 'show'
+</Sub></p>
+</td>
+</tr>
+
 </tbody>
 </table>
 </div><div class="ClearBoth"></div>
