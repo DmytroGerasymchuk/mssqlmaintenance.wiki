@@ -70,6 +70,16 @@ Im Falle der Verwendung der Datenbank-Namen-Patterns als Parameter einer Routine
 </tr>
 
 <tr>
+<td>usp_log_shrink_force_one_db</td>
+<td>SP</td>
+<td>0.994</td>
+<td><Sub>Versucht, die Verkleinerung zu der angegebenen Maximalgröße (in MB) für jede Transaktionsprotokoll-Datei der angegebenen Datenbank zu erzwingen. Zuerst wird DBCC SHRINKFILE ausgeführt, dann TX-Log-Sicherung, dann wieder DBCC SHRINKFILE. Damit wird sichergestellt, dass die Verkleinerung tatsächlick klappt, und nicht durch noch zu sichernde VLFs am Ende der TX-Log-Dateien verhindert wird.</Sub></td>
+<td>
+<p><Sub><strong>@DBName</strong><br/><strong>@MaxLogFileSize</strong></Sub></p>
+</td>
+</tr>
+
+<tr>
 <td>usp_history_cleanup</td>
 <td>SP</td>
 <td>0.4</td>
