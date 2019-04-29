@@ -138,7 +138,7 @@ Die restlichen Patterns-Argumente filtern Sitzungen &uuml;ber LIKE nach entsprec
 <td>
 <p>0.994</p>
 </td>
-<td><Sub>Zeigt den Status der gespiegelten Datenbanken. Nach Wunsch schaltet pausiert oder setzt fort das Mirroring für alle Datenbanken.</Sub></td>
+<td><Sub>Zeigt den Status der gespiegelten Datenbanken. Nach Wunsch pausiert oder setzt fort das Mirroring für alle Datenbanken (Wert <strong>suspend</strong> bzw. <strong>resume</strong> für <strong>@Operation</strong>-Parameter.</Sub></td>
 <td>
 <p><Sub>
 <strong>@Operation</strong> = 'show'
