@@ -146,6 +146,27 @@ Die restlichen Patterns-Argumente filtern Sitzungen &uuml;ber LIKE nach entsprec
 </td>
 </tr>
 
+<tr>
+<td>usp_perm_info</td>
+<td>SP</td>
+<td>0.994</td>
+<td><Sub>Listet Berechtigungen eines Datenbank-Principals auf, welche sowohl auf die Datenbank selbst als auch auf die Objekte vergeben sind. Detaillierte Beschreibung s.
+<a href="./UspPermInfoDescription">hier</a>.</Sub></td>
+<td>
+<p><Sub>
+<strong>@DBName</strong><br>
+<strong>@PrincipalName</strong><br>
+<strong>@SchemaNamePattern</strong> = '%'<br>
+<strong>@ObjectNamePattern</strong> = '%'<br>
+<strong>@ObjectTypePattern</strong> = '%'<br>
+<strong>@PermissionNamePattern</strong> = '%'<br>
+<strong>@PermissionStatePattern</strong> = '%'<br>
+<strong>@SuppressConnectPermission</strong> = 0<br>
+<strong>@SuppressToClauseInPermissionSql</strong> = 0<br>
+</Sub></p>
+</td>
+</tr>
+
 </tbody>
 </table>
 </div><div class="ClearBoth"></div>
