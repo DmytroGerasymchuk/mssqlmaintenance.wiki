@@ -147,7 +147,7 @@ Die restlichen Patterns-Argumente filtern Sitzungen &uuml;ber LIKE nach entsprec
 </tr>
 
 <tr>
-<td>usp_perm_info</td>
+<td><Sub>usp_perm_info</Sub></td>
 <td>SP</td>
 <td>0.994</td>
 <td><Sub>Listet Berechtigungen eines Datenbank-Principals auf, welche sowohl auf die Datenbank selbst als auch auf die Objekte vergeben sind. Detaillierte Beschreibung s.
