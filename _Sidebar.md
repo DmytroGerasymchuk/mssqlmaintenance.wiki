@@ -19,3 +19,4 @@
   * Diverses
     * [DB Name Patterns](DB-Name-Patterns)
     * [usp_backup](UspBackupDescription)
+    * [usp_perm_info](UspPermInfoDescription)
