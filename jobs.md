@@ -128,7 +128,7 @@ Die Liste der m&ouml;glichen Werte f&uuml;r Parameter <strong>@Subsystem</strong
 <td>
 <p><Sub>Wartet, bis alle Jobs, deren Namen dem angegebenen LIKE-Pattern entsprechen, beendet sind. Die Wartezeit wird durch Timeout-Angabe begrenzt; ist diese Zeit überschritten, wird ein Fehler generiert.<br />
 <br />
-Sollte diese Routine aus einem SQL Agent-Job-Schritt aufgerufen werden, so kann man als <strong>@SelfId</strong> die ID des aufrufenden Jobs übergeben (bspw. mittels $(ESCAPE_NONE(JOBID))), damit bei Pattern-Matching durch <strong>@JobNameLikePattern/strong> keine Deadlock-Situation entsteht, wenn der Job auf sich selbst wartet.
+Sollte diese Routine aus einem SQL Agent-Job-Schritt aufgerufen werden, so kann man als <strong>@SelfId</strong> die ID des aufrufenden Jobs übergeben - bspw. mittels $(ESCAPE_NONE(JOBID)) - damit bei Pattern-Matching durch <strong>@JobNameLikePattern</strong> keine Deadlock-Situation entsteht, wenn der Job auf sich selbst wartet.
 </Sub></p>
 </td>
 <td>
