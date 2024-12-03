@@ -23,7 +23,7 @@
 <td>
 <p><Sub><strong>@DBName</strong> = null<br>
 <br>
-Ggf. Name der Datenbank, f&uuml;r welche die detaillierten Infos gezeigt werden sollen.</Sub></p>
+Ggf. Name der Datenbank, f&uuml;r welche die detaillierten Infos angezeigt werden sollen.</Sub></p>
 </td>
 </tr>
 
