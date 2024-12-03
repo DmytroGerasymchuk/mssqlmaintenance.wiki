@@ -28,6 +28,22 @@ Ggf. Name der Datenbank, f&uuml;r welche die detaillierten Infos gezeigt werden 
 </tr>
 
 <tr>
+<td><Sub>usp_db_object_storage_info</Sub></td>
+<td>
+<p>SP</p>
+</td>
+<td>
+<p>0.994</p>
+</td>
+<td><Sub>Zeigt diverse Speicheroptionen der Tabellen und Indizes (Heaps, Clustered- und Non-Clustered-Indizes), wie Verteilung auf Partitionen, Filegroups, sowie Einstellung für Data-Compression.</Sub></td>
+<td>
+<p><Sub><strong>@DBName</strong><br>
+<br>
+Name der Datenbank, f&uuml;r welche die Infos angezeigt werden sollen.</Sub></p>
+</td>
+</tr>
+
+<tr>
 <td><Sub>usp_who3</Sub></td>
 <td>
 <p>SP</p>
